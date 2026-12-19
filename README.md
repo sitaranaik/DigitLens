@@ -23,16 +23,16 @@ DigitLens allows users to upload an image of a handwritten digit (0–9) and rec
 DigitLens uses a Convolutional Neural Network trained on the MNIST dataset.
 
 The various layers and their configurations are as follows:
--  Input : 1 × 28 × 28 grayscale image |
--  Convolution 1 : 1 → 32 filters, 3 × 3 kernel |
--  Activation : ReLU |
--  Max Pooling : 2 × 2 |
--  Convolution 2 : 32 → 64 filters, 3 × 3 kernel |
--  Activation : ReLU |
--  Max Pooling : 2 × 2 |
--  Flatten : 64 × 7 × 7 = 3136 |
--  Fully Connected : 3136 → 10 |
--  Output : 10 digit classes (0–9) |
+-  Input : 1 × 28 × 28 grayscale image 
+-  Convolution 1 : 1 → 32 filters, 3 × 3 kernel 
+-  Activation : ReLU 
+-  Max Pooling : 2 × 2 
+-  Convolution 2 : 32 → 64 filters, 3 × 3 kernel 
+-  Activation : ReLU 
+-  Max Pooling : 2 × 2 
+-  Flatten : 64 × 7 × 7 = 3136 
+-  Fully Connected : 3136 → 10 
+-  Output : 10 digit classes (0–9) 
 
 ##  Dataset and Performance
 
