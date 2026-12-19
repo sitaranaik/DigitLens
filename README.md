@@ -1,5 +1,5 @@
 
-# DigitLens 🔢
+# DigitLens 
 
 A handwritten digit recognition web application powered by a Convolutional Neural Network (CNN) built using PyTorch.
 
